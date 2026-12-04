@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Muhammad Ubaid — Frontend Web Developer from Pakistan. Explore selected web projects, skills, services and contact details.">
+  <meta name="keywords" content="Muhammad Ubaid, Frontend Developer, HTML, CSS, JavaScript, Web Developer Pakistan">
+  <meta name="author" content="Muhammad Ubaid">
+  <title>Muhammad Ubaid | Frontend Web Developer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23050505'/%3E%3Ctext x='50' y='65' font-size='48' text-anchor='middle' fill='%23ff1a3c' font-family='Arial' font-weight='bold'%3EMU%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#050505;--panel:rgba(18,18,21,.72);--red:#ff1a3c;--red2:#b30020;--white:#f5f5f7;--muted:#a4a4ad;--line:rgba(255,255,255,.12);--glow:0 0 35px rgba(255,26,60,.16)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:Inter, sans-serif;background:var(--bg);color:var(--white);overflow-x:hidden;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    button,input,textarea{font:inherit}
+    #particles{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
+    body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 75% 12%,rgba(179,0,32,.13),transparent 35%),radial-gradient(ellipse at 10% 70%,rgba(255,26,60,.07),transparent 35%)}
+    .container{width:min(1160px,calc(100% - 44px));margin:auto}
+    .nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);width:min(1160px,calc(100% - 28px));z-index:20;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border:1px solid var(--line);border-radius:18px;background:rgba(8,8,10,.76);backdrop-filter:blur(18px);box-shadow:0 12px 45px rgba(0,0,0,.3)}
+    .brand{font:700 20px "Space Grotesk";letter-spacing:1px}.brand span{color:var(--red)}
+    .nav-links{display:flex;align-items:center;gap:26px}.nav-links a{font-size:12px;color:#d0d0d5;transition:.25s}.nav-links a:hover{color:var(--red)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:10px;border:1px solid rgba(255,26,60,.65);font-size:12px;font-weight:700;letter-spacing:.2px;transition:.25s;cursor:pointer}
+    .btn-primary{background:linear-gradient(135deg,var(--red),var(--red2));box-shadow:0 0 25px rgba(255,26,60,.22);color:white}
+    .btn-outline{background:rgba(255,255,255,.025);border-color:rgba(255,255,255,.25)}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 0 28px rgba(255,26,60,.3)}
+    .menu-btn{display:none;background:none;color:white;border:0;font-size:25px}
+    section{padding:105px 0}
+    .hero{min-height:100vh;display:flex;align-items:center;padding-top:130px}
+    .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:60px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#ff8091;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    .pulse{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 13px var(--red)}
+    h1{font:800 clamp(46px,7vw,88px)/.99 "Space Grotesk";letter-spacing:-5px;margin:20px 0}
+    h1 span{color:var(--red);text-shadow:0 0 30px rgba(255,26,60,.25)}
+    .hero h2{font:600 16px "Space Grotesk";color:#d9d9df;letter-spacing:1.5px;text-transform:uppercase}
+    .hero p{max-width:570px;color:var(--muted);font-size:15px;margin:20px 0 27px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-meta{display:flex;gap:22px;margin-top:38px;color:#aaa;font-size:11px}.hero-meta b{color:white;display:block;font-size:15px}
+    .portrait-wrap{position:relative;width:min(100%,410px);margin:auto}
+    .portrait-wrap:before{content:"";position:absolute;inset:-15px;border:1px solid rgba(255,26,60,.5);border-radius:28px;transform:rotate(5deg);box-shadow:0 0 55px rgba(255,26,60,.15)}
+    .portrait-wrap:after{content:"";position:absolute;inset:25% -30px auto auto;width:90px;height:90px;border-radius:50%;background:rgba(255,26,60,.25);filter:blur(35px);z-index:-1}
+    .portrait{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:22px;border:1px solid rgba(255,255,255,.22);background:linear-gradient(145deg,#1b1014,#111)}
+    .photo-note{position:absolute;bottom:18px;left:18px;padding:9px 13px;border:1px solid var(--line);border-radius:10px;background:rgba(0,0,0,.7);backdrop-filter:blur(12px);font-size:10px;color:#ddd}
+    .section-head{margin-bottom:38px}.kicker{color:var(--red);font-size:11px;font-weight:800;letter-spacing:2.5px}.section-head h2{font:800 clamp(30px,4vw,48px)/1.1 "Space Grotesk";margin-top:9px;letter-spacing:-1.5px}.section-head h2 span{color:var(--red)}
+    .glass{background:var(--panel);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(16px);box-shadow:var(--glow);transition:transform .3s,border-color .3s,box-shadow .3s}
+    .glass:hover{transform:translateY(-5px);border-color:rgba(255,26,60,.42);box-shadow:0 15px 45px rgba(255,26,60,.12)}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}.about-copy{padding:32px}.about-copy p{color:var(--muted);font-size:14px;margin:12px 0}
+    .tag-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.tag{font-size:10px;color:#ffc0ca;border:1px solid rgba(255,26,60,.25);background:rgba(255,26,60,.07);padding:6px 10px;border-radius:30px}
+    .about-side{padding:28px;display:flex;flex-direction:column;justify-content:center}.about-side .big{font:800 48px "Space Grotesk";color:var(--red)}.about-side p{font-size:13px;color:var(--muted)}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .project{overflow:hidden}.project-visual{height:205px;display:grid;place-items:center;background:radial-gradient(circle at 50% 50%,rgba(255,26,60,.2),transparent 55%),linear-gradient(135deg,#17171b,#080808);border-bottom:1px solid var(--line);position:relative}
+    .project-visual .symbol{font:800 55px "Space Grotesk";color:rgba(255,255,255,.85);text-shadow:0 0 35px rgba(255,26,60,.6)}
+    .project-visual small{position:absolute;bottom:14px;right:16px;color:#777;font-size:9px;letter-spacing:2px}
+    .project-body{padding:23px}.project-body h3{font:700 20px "Space Grotesk"}.project-body p{font-size:12px;color:var(--muted);margin:9px 0 14px}.project-links{display:flex;gap:10px;margin-top:18px}.project-links a{font-size:11px;color:#ff8798;border-bottom:1px solid rgba(255,26,60,.4);padding-bottom:2px}
+    .service-list{display:grid;gap:12px}.service{padding:20px 23px;display:flex;justify-content:space-between;align-items:center;gap:20px}.service h3{font:600 16px "Space Grotesk"}.service p{font-size:11px;color:var(--muted);margin-top:4px}.price{white-space:nowrap;color:#ff8798;font-size:11px;border:1px solid rgba(255,26,60,.3);border-radius:30px;padding:7px 12px}
+    .skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{padding:22px}.skill .skill-icon{font-size:20px;color:var(--red)}.skill h3{font:600 14px "Space Grotesk";margin:10px 0 5px}.skill p{font-size:10px;color:var(--muted)}
+    .academy{padding:30px;display:flex;justify-content:space-between;align-items:center;gap:25px}.academy h3{font:700 24px "Space Grotesk"}.academy p{font-size:12px;color:var(--muted);max-width:650px;margin-top:8px}
+    .contact-grid{display:grid;grid-template-columns:1fr .8fr;gap:20px}.contact-form,.contact-info{padding:28px}.field{margin-bottom:14px}.field label{display:block;font-size:11px;color:#ccc;margin-bottom:7px}.field input,.field textarea{width:100%;padding:13px 14px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:9px;color:white;outline:none}.field input:focus,.field textarea:focus{border-color:var(--red)}.field textarea{min-height:125px;resize:vertical}.contact-info h3{font:700 21px "Space Grotesk";margin-bottom:12px}.contact-info p{font-size:12px;color:var(--muted);margin-bottom:18px}.contact-link{display:block;padding:12px 0;border-bottom:1px solid var(--line);font-size:12px;color:#eee}.contact-link span{color:var(--red);margin-right:10px}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:#777;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.top{color:#ff8293}
+    .reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:850px){.hero-grid{gap:35px}.skills-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:680px){.container{width:min(100% - 30px,560px)}.nav{top:8px;padding:11px 14px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:58px;left:0;right:0;padding:18px;background:rgba(8,8,10,.97);border:1px solid var(--line);border-radius:14px;flex-direction:column;gap:18px}.nav-links.open{display:flex}.nav-hire{display:none}section{padding:75px 0}.hero{padding-top:115px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:50px}.hero-copy{text-align:center}.hero-copy p{margin-left:auto;margin-right:auto}.hero-actions,.hero-meta{justify-content:center}h1{letter-spacing:-3px}.portrait-wrap{width:min(78%,340px)}.about-grid,.contact-grid,.project-grid{grid-template-columns:1fr}.service{align-items:flex-start;flex-direction:column;gap:10px}.academy{align-items:flex-start;flex-direction:column}.footer-inner{flex-direction:column;text-align:center}.project-visual{height:180px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <!-- Sticky navigation -->
+  <nav class="nav">
+    <a class="brand" href="#home">MU<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </div>
+    <a class="btn btn-primary nav-hire" href="#contact">Hire Me ↗</a>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><i class="pulse"></i> Available for opportunities</div>
+          <h1>MUHAMMAD<br><span>UBAID.</span></h1>
+          <h2>Frontend Web Developer</h2>
+          <p>I build clean, responsive and engaging web experiences. I enjoy turning ideas into practical digital products while continuously learning modern web technologies.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="cvLink" href="Muhammad-Ubaid-CV.pdf" download>Download CV ↓</a>
+            <a class="btn btn-outline" href="#projects">Explore Projects ↘</a>
+          </div>
+          <div class="hero-meta"><div><b>02+</b>Selected websites</div><div><b>HTML · CSS · JS</b>Core stack</div><div><b>Pakistan</b>Based in</div></div>
+        </div>
+        <div class="portrait-wrap reveal">
+          <!-- Put your image named ubaid-profile.jpg beside index.html -->
+          <img class="portrait" src="ubaid-profile.jpg" alt="Portrait of Muhammad Ubaid" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="portrait" style="display:none;place-items:center;color:#ff8293;font:700 18px 'Space Grotesk';text-align:center;padding:25px">Add your photo:<br>ubaid-profile.jpg</div>
+          <div class="photo-note">MUHAMMAD UBAID / DEVELOPER</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">01 / WHO I AM</div><h2>Building with purpose<span>.</span></h2></div>
+        <div class="about-grid">
+          <article class="glass about-copy reveal">
+            <p>I’m Muhammad Ubaid, a Frontend Web Developer from Pakistan with a background in Information Technology. I focus on building responsive websites with thoughtful layouts, clear structure and smooth interactions.</p>
+            <p>I’m also the Founder &amp; CEO of Zenvora Global Learning Academy, where I’m working to make practical digital learning more accessible.</p>
+            <div class="tag-row"><span class="tag">Frontend Development</span><span class="tag">Responsive Design</span><span class="tag">Problem Solving</span><span class="tag">Continuous Learning</span></div>
+          </article>
+          <aside class="glass about-side reveal"><div class="big">01<span style="color:white">/</span>26</div><h3>IT · DAE</h3><p>Diploma of Associate Engineering in Information Technology — Government Polytechnic Institute Boys Landhi, SBTE. Completed 2026.</p></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real projects supplied by the user -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">02 / SELECTED WORK</div><h2>Projects<span>.</span></h2></div>
+        <div class="project-grid">
+          <article class="glass project reveal">
+            <div class="project-visual"><div class="symbol">Z.</div><small>LEARNING PLATFORM</small></div>
+            <div class="project-body"><h3>Zenvora Global Learning Academy</h3><p>An online learning academy website presenting courses, schedule, founder information and learner enquiries.</p><div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><div class="project-links"><a href="https://zenvoraacademy.github.io/" target="_blank" rel="noopener">Live Website ↗</a></div></div>
+          </article>
+          <article class="glass project reveal">
+            <div class="project-visual"><div class="symbol">SAIM.</div><small>WATCH STORE WEBSITE</small></div>
+            <div class="project-body"><h3>Saim Watch Co.</h3><p>A watch-store website created for a friend, featuring a product-focused layout and WhatsApp ordering flow.</p><div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><div class="project-links"><a href="https://zenvoraacademy.github.io/project-2/" target="_blank" rel="noopener">Live Website ↗</a></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services: no invented prices -->
+    <section id="services">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">03 / WHAT I CAN HELP WITH</div><h2>Services<span>.</span></h2></div>
+        <div class="service-list">
+          <article class="glass service reveal"><div><h3>Website Development</h3><p>Responsive landing pages and multi-section websites using HTML, CSS and JavaScript.</p></div><span class="price">Let’s discuss</span></article>
+          <article class="glass service reveal"><div><h3>Website Updates &amp; Maintenance</h3><p>Content updates, layout improvements, responsive fixes and basic website maintenance.</p></div><span class="price">Let’s discuss</span></article>
+          <article class="glass service reveal"><div><h3>Excel &amp; Data Support</h3><p>Organizing spreadsheets, basic data cleaning and structured data-entry assistance.</p></div><span class="price">Let’s discuss</span></article>
+          <article class="glass service reveal"><div><h3>Power BI — Beginner Level</h3><p>Basic dashboard and data-visualization work within my current learning level.</p></div><span class="price">Let’s discuss</span></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">04 / TOOLS I WORK WITH</div><h2>Skills<span>.</span></h2></div>
+        <div class="skills-grid">
+          <article class="glass skill reveal"><div class="skill-icon">⌘</div><h3>HTML</h3><p>Semantic page structure</p></article>
+          <article class="glass skill reveal"><div class="skill-icon">✳</div><h3>CSS</h3><p>Layouts and responsive styling</p></article>
+          <article class="glass skill reveal"><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Vanilla JS interactions</p></article>
+          <article class="glass skill reveal"><div class="skill-icon">▣</div><h3>Responsive Design</h3><p>Mobile-friendly interfaces</p></article>
+          <article class="glass skill reveal"><div class="skill-icon">✧</div><h3>AI Prompt Engineering</h3><p>Practical AI prompting</p></article>
+          <article class="glass skill reveal"><div class="skill-icon">▤</div><h3>ChatGPT for Data Analytics</h3><p>Course-based learning</p></article>
+          <article class="glass skill reveal"><div class="skill-icon">▥</div><h3>Power BI</h3><p>Beginner level</p></article>
+          <article class="glass skill reveal"><div class="skill-icon">↗</div><h3>Continuous Learning</h3><p>Growing technical skills</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academy -->
+    <section id="academy">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">05 / FOUNDER &amp; CEO</div><h2>Beyond the code<span>.</span></h2></div>
+        <div class="glass academy reveal"><div><h3>Zenvora Global Learning Academy</h3><p>Building a learning platform focused on practical digital skills and accessible online education.</p></div><a class="btn btn-outline" href="https://zenvoraacademy.github.io/" target="_blank" rel="noopener">Visit Academy ↗</a></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-head reveal"><div class="kicker">06 / LET’S CONNECT</div><h2>Have a project in mind<span>?</span></h2></div>
+        <div class="contact-grid">
+          <form class="glass contact-form reveal" id="contactForm">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required></div>
+            <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea></div>
+            <button class="btn btn-primary" type="submit">Send Message ↗</button>
+          </form>
+          <aside class="glass contact-info reveal"><h3>Contact details</h3><p>Have an idea or want to discuss a project? Reach out through any of these channels.</p>
+            <a class="contact-link" href="mailto:ubaidanis66@gmail.com"><span>✉</span>ubaidanis66@gmail.com</a>
+            <a class="contact-link" href="https://wa.me/923101219268" target="_blank" rel="noopener"><span>◉</span>WhatsApp: +92 310 1219268</a>
+            <a class="contact-link" href="https://www.linkedin.com/in/muhammad-ubaid-anis-33b6843a1" target="_blank" rel="noopener"><span>in</span>LinkedIn Profile</a>
+            <a class="contact-link" href="https://github.com/zenvoraacademy" target="_blank" rel="noopener"><span>⌘</span>GitHub: zenvoraacademy</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Muhammad Ubaid. Built with purpose.</span><a class="top" href="#home">Back to top ↑</a></div></footer>
+
+  <script>
+    /* ================= EDIT YOUR PERSONAL DETAILS HERE ================= */
+    const PORTFOLIO = {
+      name: "Muhammad Ubaid",
+      role: "Frontend Web Developer",
+      email: "ubaidanis66@gmail.com",
+      whatsapp: "923101219268",
+      linkedin: "https://www.linkedin.com/in/muhammad-ubaid-anis-33b6843a1",
+      github: "https://github.com/zenvoraacademy",
+      photo: "ubaid-profile.jpg",
+      cv: "Muhammad-Ubaid-CV.pdf"
+    };
+    /* ================= MOBILE NAVIGATION ================= */
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => navLinks.classList.remove("open")));
+
+    /* ================= SCROLL REVEAL ANIMATIONS ================= */
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    /* ================= CONTACT FORM: OPENS EMAIL APP ================= */
+    document.getElementById("contactForm").addEventListener("submit", event => {
+      event.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const subject = encodeURIComponent("Portfolio enquiry from " + name);
+      const body = encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\n" + message);
+      window.location.href = "mailto:" + PORTFOLIO.email + "?subject=" + subject + "&body=" + body;
+    });
+
+    /* ================= FLOATING RED PARTICLES ================= */
+    const canvas = document.getElementById("particles");
+    const ctx = canvas.getContext("2d");
+    let particles = [];
+    function resizeCanvas() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = window.innerWidth * dpr;
+      canvas.height = window.innerHeight * dpr;
+      canvas.style.width = window.innerWidth + "px";
+      canvas.style.height = window.innerHeight + "px";
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      particles = Array.from({length: Math.min(55, Math.floor(window.innerWidth / 22))}, () => ({
+        x: Math.random() * window.innerWidth,
+        y: Math.random() * window.innerHeight,
+        r: Math.random() * 1.8 + .5,
+        speed: Math.random() * .35 + .12,
+        drift: (Math.random() - .5) * .25,
+        alpha: Math.random() * .5 + .15
+      }));
+    }
+    function animateParticles() {
+      ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+      particles.forEach(p => {
+        p.y -= p.speed; p.x += p.drift;
+        if (p.y < -5) { p.y = window.innerHeight + 5; p.x = Math.random() * window.innerWidth; }
+        if (p.x < -5 || p.x > window.innerWidth + 5) p.drift *= -1;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255,26,60,${p.alpha})`; ctx.shadowBlur = 12; ctx.shadowColor = "#ff1a3c"; ctx.fill();
+      });
+      requestAnimationFrame(animateParticles);
+    }
+    resizeCanvas();
+    window.addEventListener("resize", resizeCanvas);
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) animateParticles();
+  </script>
+</body>
+</html>
